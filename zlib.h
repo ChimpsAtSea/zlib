@@ -623,6 +623,11 @@ ZEXTERN int ZEXPORT compress OF((Bytef *dest,   uLongf *destLen,
 ZEXTERN int ZEXPORT compress2 OF((Bytef *dest,   uLongf *destLen,
                                   const Bytef *source, uLong sourceLen,
                                   int level));
+
+ZEXTERN int ZEXPORT compress3 OF((Bytef *dest,   uLongf *destLen,
+                                  const Bytef *source, uLong sourceLen,
+                                  int level, alloc_func in_alloc,
+                                  free_func in_free, voidpf in_opaque));
 /*
      Compresses the source buffer into the destination buffer. The level
    parameter has the same meaning as in deflateInit.  sourceLen is the byte
